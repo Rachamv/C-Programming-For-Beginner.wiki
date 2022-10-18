@@ -53,6 +53,20 @@ The code above shows the basic structure of a C program. Let's now explore this 
 ### Basic Structure of a C Program
 
 A C program needs many lines even for a simple program.
+<p>If you feel intimidated by the program, DO NOT! Because there is good news; we don't have to remember everything. So what do we need to consider to get started? For now, remember that any C program we  write will follow this structure:</p>
+
+```
+#include <stdio.h> 
+
+int main() {
+
+  ...
+
+ our code goes inside these curly braces.
+
+  return 0;
+}
+```
 
 
 REFERENCES & RESOURCES:
