@@ -28,7 +28,7 @@ Before you begin to write codes you should know what learning to program means
 <p>To make good progress in your programming task, you need to test your work as early and as thoroughly as possible. Everybody makes mistakes while programming and finding mistakes in programs consume a very large part of a programmer’s workday.</p>
 <p>The last important point is how you express your thoughts as code. In the same way that you can express the same argument in different ways in a normal English essay, you can express the same problem-solving method in different ways in code.</p>
 <p>Don’t be afraid to Google for idiomatic ways of doing the things you’d like to do (after you tried doing them yourself!). Remember that you don’t write the program for the computer, you write it for other humans (maybe a future you!). Choose names that explain things, and add comments where these names don’t suffice.</p>
-[C Programming For Beginners (1).pdf](https://github.com/Rachamv/C-Programming-For-Beginner/files/9808270/C.Programming.For.Beginners.1.pdf)
+[C Programming Course Pledge]((https://github.com/Rachamv/C-Programming-For-Beginner/blob/main/C%20Programming%20For%20Beginners%20(1).pdf))
 
 
 
