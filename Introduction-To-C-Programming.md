@@ -1,10 +1,21 @@
 # Introduction To C Programming
+---
+## Objective:
+<p>The first and foremost thing you need to know and understand is the nature of C Language! </p>
+<p>You’re required to go through the fundamentals of the C Language, such as the origin of the language, its features & applications, how to compile and run a C program, etc. Furthermore, you need to create your first C program as well to get a better understanding of C programming. In this initial stage, you’re required to get familiar with the basics of the language as much as you can!</p>
+
+* C Language Introduction
+* Features of C Language
+* Benefits of C over other languages
+* Compilation of C program
+* Hello World Program in C
+
 Before you begin to write codes you should know what learning to program means
 
 ## Introduction to programming in general
 
-<p>Learning to program means learning how to solve problems using code. Conceptually it is not very difficult to write a program that solves a problem that you can solve yourself. The skill you need to acquire is thinking very precisely about how you solve the problem and breaking it down into steps that are so simple that a computer can execute them. I encourage you to first solve a few instances of a problem by hand and think about what you did to find the solution.</p>
-<p>To make good progress in your programming task, you need to test your work as early and as thoroughly as possible. Everybody makes mistakes while programming and finding mistakes in programs consume a very large part of a programmer’s workday.</p>
+<p>Learning to program means learning how to solve problems using code. Conceptually it is not very difficult to write a program that solves a problem you can solve yourself. The skill you need to acquire is thinking very precisely about how you solve the problem and breaking it down into steps that are so simple that a computer can execute them. I encourage you to first solve a few instances of a problem by hand and think about what you did to find the solution.</p>
+<p>To make good progress in your programming task, you must test your work as early and thoroughly as possible. Everybody makes mistakes while programming and finding mistakes in programs consume a huge part of a programmer’s workday.</p>
 <p>The last important point is how you express your thoughts as code. In the same way that you can express the same argument in different ways in a normal English essay, you can express the same problem-solving method in different ways in code.</p>
 <p>Don’t be afraid to Google for idiomatic ways of doing the things you’d like to do (after you tried doing them yourself!). Remember that you don’t write the program for the computer, you write it for other humans (maybe a future you!). Choose names that explain things, and add comments where these names don’t suffice.</p>
 
@@ -21,6 +32,7 @@ How to download, setup, and other related questions [on Code::Blocks click here]
 
 #### Facts about C.
 
+* C was developed by Dennis Ritchie in the year 1972.
 * C was invented to write an operating system called UNIX.
 * C is a successor of B language which was introduced around the early 1970s.
 * The language was formalized in 1988 by the American National Standard Institute (ANSI).
@@ -29,6 +41,27 @@ How to download, setup, and other related questions [on Code::Blocks click here]
 * Most of the state-of-the-art software has been implemented using C.
 * C is a Structured language.
 * It can be compiled on a variety of computer platforms.
+
+### Features of C Programming Language: 
+
+* Procedural Language
+* Fast and Efficient
+* Modularity
+* Statically Type
+* General-Purpose Language
+* Rich set of built-in Operators
+* Libraries with rich Functions
+* Low-Level Language
+* Portability
+* Easy to Extend
+
+Let us see the features one by one: 
+* [Procedural language](https://www.computerhope.com/jargon/p/proclang.htm): is a computer programming language that follows, in order, a set of commands. Examples of computer procedural languages are BASIC, C, FORTRAN, Java, and Pascal. The C program can contain more than one function to perform a specific task. 
+
+* Fast and Efficient: Newer languages such as java and python provide more features than C programming language, but their performance rate suffers as a result of additional processing in these languages.
+The C programming language, as a low-level language, allows programmers to directly manipulate computer hardware, whereas higher-level languages do not. That is one of the reasons why the C programming language is considered the best place to begin learning programming languages. Because statically typed languages are faster than dynamically typed languages, it is fast.
+
+
 
 ## Your First C Program
 
