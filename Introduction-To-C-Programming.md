@@ -17,7 +17,7 @@ Before you begin to write codes you should know what learning to program means
 <p>Learning to program means learning how to solve problems using code. Conceptually it is not very difficult to write a program that solves a problem you can solve yourself. The skill you need to acquire is thinking very precisely about how you solve the problem and breaking it down into steps that are so simple that a computer can execute them. I encourage you to first solve a few instances of a problem by hand and think about what you did to find the solution.</p>
 <p>To make good progress in your programming task, you must test your work as early and thoroughly as possible. Everybody makes mistakes while programming and finding mistakes in programs consume a huge part of a programmer’s workday.</p>
 <p>The last important point is how you express your thoughts as code. In the same way that you can express the same argument in different ways in a normal English essay, you can express the same problem-solving method in different ways in code.</p>
-<p>Don’t be afraid to Google for idiomatic ways of doing the things you’d like to do (after you tried doing them yourself!). Remember that you don’t write the program for the computer, you write it for other humans (maybe a future you!). Choose names that explain things, and add comments where these names don’t suffice.</p>
+<p>Don’t be afraid to Google for idiomatic ways of doing the things you’d like to do (after you tried doing them yourself!). Remember that you don’t write the program for the computer, you write it for other humans (maybe a future you!).</p>
 
 [C Programming Course Pledge](https://github.com/Rachamv/C-Programming-For-Beginner/blob/main/C%20Programming%20For%20Beginners%20(1).pdf)
 
@@ -92,7 +92,85 @@ Databases: PostgreSQL, Oracle, MySQL, MS SQL Server, etc.
 * C implements algorithms and data structures swiftly, facilitating faster computations in programs. This has enabled the use of C in applications requiring higher degrees of calculations like MATLAB and Mathematica.
 Riding on these advantages, C became dominant and spread quickly from embedded microcontrollers to supercomputers.
 
-* The C language has formed the basis for many languages including C++, C–, C#, Objective-C, BitC, C-shell, D, Java, JavaScript, Go, Rust, Julia, Limbo, LPC, PHP, Python, Perl, Seed7, Vala, Verilog, and many more other languages are there.
+* The C language has formed the basis for many languages including C++, C–, C#, Objective-C, C-shell, D, Java, JavaScript, Go, Rust, Limbo, PHP, Python, Perl, and many more other languages are there.
+
+## Compilation of C program
+
+Compilers are tools that turn source code into machine-readable code that computers can understand. Since C is a low-level language it requires a compiler to convert program into executable code that can be run on our machine.
+If you are using an IDE like Code::Blocks, you can easily build and run your source code without worrying about compiling, the IDE do the works for you. But what if you want to compile from your terminal?.
+Here are few steps we use on an Ubuntu machine with GCC compiler.
+note for Window users you will need to first install GCC. To know more on how to set up the local GCC compiler [here is the  tutorial](https://www.scaler.com/topics/c/c-compiler-for-windows/).
+
+We begin by writing a simple C program and save it as **nice.c**
+This a basic program for adding two integers.
+
+Then run the following command to compile it.
+
+```
+$ gcc -Wall Nice.c -o nice
+```
+
+* The -Wall option allows all compiler warning messages. This option is suggested for producing better code.
+
+* The -o option specifies the name of the output file. If we do not use this option, an output file called a.out will be created.
+
+Let see what happen throughout the compilation process.
+A C program must go through four stages before it can be executed:
+
+* Pre-processing
+* Compilation
+* Assembly
+* Linking
+
+By executing below command, We get the all intermediate files in the current directory along with the executable.
+```
+$gcc -Wall -save-temps nice.c –o nice
+```
+The following screenshot shows all generated intermediate files.
+<img alt="list" width="50%" height="150" src="https://github.com/Rachamv/C-Programming-For-Beginner/blob/main/src/img/list.png" />
+
+This is the initial step in which source code is transmitted. This stage includes the following:
+
+Comment Removal 
+Expansion of Macros
+Expansion of the included files.
+Conditional compilation
+The preprocessed output is stored in the **nice.i**. Let’s see what’s inside nice.i: using $vim **nice.i**  
+<img alt="list" width="50%" height="150" src="https://github.com/Rachamv/C-Programming-For-Beginner/blob/main/src/img/preprocessed.png" />
+
+In the above output, source file is filled with lots and lots of info, but at the end our code is preserved. 
+
+Analysis: 
+printf contains now ("c") rather than add(" a, b ") that’s because macros have expanded.
+Comments are stripped off.
+```
+#include <stdio.h> 
+```
+is missing instead we see lots of code. So header files has been expanded and included in our source file.
+Compiling
+
+The next step is to compile **nice.i** and produce an intermediate compiled output file called **nice.s**. This file is in assembly level instructions. Let’s see through this file using $vi **nice.s**  
+The picture shows that it is in assembly language, which assembler can understand.
+ <img alt="list" width="50%" height="150" src="https://github.com/Rachamv/C-Programming-For-Beginner/blob/main/src/img/assembly_lang.png" />
+
+Assembly
+In this phase the **nice.s** is taken as input and turned into **nice.o** by assembler. This file contain machine level instructions. At this phase, only existing code is converted into machine language, the function calls like printf() are not resolved. Let’s view this file using $vi **nice.o** 
+Linking
+<img alt="list" width="50%" height="150" src="https://github.com/Rachamv/C-Programming-For-Beginner/blob/main/src/img/Linker.png" />
+
+
+This is the final phase in which all the linking of function calls with their definitions are done. Linker knows where all these functions are implemented. Linker does some extra work also, it adds some extra code to our program which is required when the program starts and ends. For example, there is a code which is required for setting up the environment like passing command line arguments.
+
+This task can be easily verified by using $size nice.o and $size nice. Through these commands, we know that how output file increases from an object file to an executable file. This is because of the extra code that linker adds with our program. 
+<img alt="list" width="50%" height="150" src="https://github.com/Rachamv/C-Programming-For-Beginner/blob/main/src/img/size.png" />
+
+Note that GCC by default does dynamic linking, so printf() is dynamically linked in above program. more details on static and dynamic linkings.
+
+
+
+
+
+
 
 
 ## Your First C Program
