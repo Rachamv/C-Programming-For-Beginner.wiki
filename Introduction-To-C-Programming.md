@@ -8,7 +8,6 @@
 * Features of C Language
 * Benefits of C over other languages
 * Compilation of C program
-* Hello World Program in C
 
 Before you begin to write codes you should know what learning to program means
 
@@ -24,7 +23,7 @@ Before you begin to write codes you should know what learning to program means
 ### Get Start
 
 To get started we need to download the IDE Code::Blocks
-How to download, setup, and other related questions [on Code::Blocks click here](http://wiki.codeblocks.org/index.php?title=Main_Page) also you can read more about the [Code::Blocks user manual](http://www.codeblocks.org/docs/main_codeblocks_en.html)
+For more information on how to download, setup, and other related questions [on Code::Blocks click here](http://wiki.codeblocks.org/index.php?title=Main_Page) also you can read more about the [Code::Blocks user manual](http://www.codeblocks.org/docs/main_codeblocks_en.html)
 
 <p>C is a powerful, general-purpose programming language originally developed to rewrite the UNIX operating system. Apart from that, modern web browsers like Google's Chrome and Firefox, database management systems like MySQL, and hundreds of other applications use C.</p>
 <p>C. taught to many beginners as the first programming language. That's because learning C will help you understand how software and hardware interact with each other. This course is an excellent introduction to C 
@@ -54,6 +53,7 @@ How to download, setup, and other related questions [on Code::Blocks click here]
 * Low-Level Language
 * Portability
 * Easy to Extend
+* C language is case-sensitive.
 
 Let us see the features one by one: 
 * [Procedural language](https://www.computerhope.com/jargon/p/proclang.htm): is a computer programming language that follows, in order, a set of commands. Examples of computer procedural languages are BASIC, C, FORTRAN, Java, and Pascal. The C program can contain more than one function to perform a specific task. 
@@ -87,7 +87,6 @@ Databases: PostgreSQL, Oracle, MySQL, MS SQL Server, etc.
 
 * Various features of C including direct access to machine-level hardware APIs, the presence of C compilers, deterministic resource use, and dynamic memory allocation make C language an optimum choice for scripting applications and drivers of embedded systems.
 
-* C language is case-sensitive which means lowercase and uppercase letters are treated differently.
 
 * C implements algorithms and data structures swiftly, facilitating faster computations in programs. This has enabled the use of C in applications requiring higher degrees of calculations like MATLAB and Mathematica.
 Riding on these advantages, C became dominant and spread quickly from embedded microcontrollers to supercomputers.
@@ -103,6 +102,22 @@ note for Window users you will need to first install GCC. To know more on how to
 
 We begin by writing a simple C program and save it as **nice.c**
 This a basic program for adding two integers.
+```
+#include <stdio.h>
+/**
+ * main-Entry point
+ * Addition of numbers
+ * Return: Always 0 (success).
+ */
+
+int main() {
+int a = 45;
+int b = 5;
+int c = a + b;
+printf("%d", c);
+return 0;
+}
+```
 
 Then run the following command to compile it.
 
@@ -131,10 +146,11 @@ The following screenshot shows all generated intermediate files.
 
 This is the initial step in which source code is transmitted. This stage includes the following:
 
-Comment Removal 
-Expansion of Macros
-Expansion of the included files.
-Conditional compilation
+* Comment Removal 
+* Expansion of Macros
+* Expansion of the included files.
+* Conditional compilation
+
 The preprocessed output is stored in the **nice.i**. Let’s see what’s inside nice.i: using $vim **nice.i**  
 <img alt="list" width="50%" height="150" src="https://github.com/Rachamv/C-Programming-For-Beginner/blob/main/src/img/preprocessed.png" />
 
@@ -166,50 +182,13 @@ This task can be easily verified by using $size nice.o and $size nice. Through t
 
 Note that GCC by default does dynamic linking, so printf() is dynamically linked in above program. more details on static and dynamic linkings.
 
+Next: [Your First C Program](https://github.com/Rachamv/C-Programming-For-Beginner/wiki/Your-First-C-Program)
 
 
 
 
 
 
-
-## Your First C Program
-
-Just to give you a little excitement about C programming, We will write a simple Hello, World! program.
-
-```
-#include <stdio.h>
- 
-int main() {
- 
-  printf("Hello, World!");
- 
-  return 0;
-}
-```
-Don't worry about the code. For now, just write the code in your Code::Blocks and press the "Build and Run" button to run the code.
-
-If you get **"Hello, World!"** as output, congratulations, you have successfully run your first program.
-
-The code above shows the basic structure of a C program. Let's now explore this topic in brief.
-
-### Basic Structure of a C Program
-
-A C program needs many lines even for a simple program.
-<p>If you feel intimidated by the program, DO NOT! Because there is good news; we don't have to remember everything. So what do we need to consider to get started? For now, remember that any C program we  write will follow this structure:</p>
-
-```
-#include <stdio.h> 
-
-int main() {
-
-  ...
-
- our code goes inside these curly braces.
-
-  return 0;
-}
-```
 
 
 REFERENCES & RESOURCES:
