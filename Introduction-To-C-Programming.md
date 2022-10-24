@@ -61,6 +61,38 @@ Let us see the features one by one:
 * Fast and Efficient: Newer languages such as java and python provide more features than C programming language, but their performance rate suffers as a result of additional processing in these languages.
 The C programming language, as a low-level language, allows programmers to directly manipulate computer hardware, whereas higher-level languages do not. That is one of the reasons why the C programming language is considered the best place to begin learning programming languages. Because statically typed languages are faster than dynamically typed languages, it is fast.
 
+* When effectively built, modularity is a design in which programs are separated into modules that are interchangeable and independent subprograms. This is a notion of saving C programming language code in the form of libraries for future usage. C programming language can only achieve so much on its own; the majority of its power is contained by its libraries. C has its own library to tackle common problems, and we may call a certain function by utilizing a header file contained in its library.
+
+* Statically Typed: The C programming language is statically typed. That is, the type of variable is verified at compilation but not at run time. This implies that every time a programmer types a program, they must specify the kind of variables used.
+
+* General Purpose Language: From system programming to photo editing software, the C programming language is used in various applications. Some of the common applications where it’s used are as follows: 
+Operating systems: Windows, Linux, iOS, Android, OXS
+Databases: PostgreSQL, Oracle, MySQL, MS SQL Server, etc.
+
+* Rich set of built-in Operators: It is a diversified language with a rich set of built-in operators which are used in writing complex or simplified C programs. 
+
+* Libraries with rich Functions: Robust libraries and functions in C help even a beginner coder to code with ease. 
+ 
+
+* Low-Level Language: As it is a low-level language so it has the combined form of both capabilities of assembly language and features of the high-level language. 
+ 
+
+* Portability: C language is lavishly portable as programs that are written in C language can run and compile on any system with either no or small changes. 
+ 
+
+* Easy to Extend: Programs written in C language can be extended means when a program is already written in it then some more features and operations can be added to it. 
+
+## Benefits of C language over other programming languages
+* C is a structured programming language that allows a complex program to be broken into simpler programs called functions. It also allows the free movement of data across these functions.
+
+* Various features of C including direct access to machine-level hardware APIs, the presence of C compilers, deterministic resource use, and dynamic memory allocation make C language an optimum choice for scripting applications and drivers of embedded systems.
+
+* C language is case-sensitive which means lowercase and uppercase letters are treated differently.
+
+* C implements algorithms and data structures swiftly, facilitating faster computations in programs. This has enabled the use of C in applications requiring higher degrees of calculations like MATLAB and Mathematica.
+Riding on these advantages, C became dominant and spread quickly from embedded microcontrollers to supercomputers.
+
+* The C language has formed the basis for many languages including C++, C–, C#, Objective-C, BitC, C-shell, D, Java, JavaScript, Go, Rust, Julia, Limbo, LPC, PHP, Python, Perl, Seed7, Vala, Verilog, and many more other languages are there.
 
 
 ## Your First C Program
