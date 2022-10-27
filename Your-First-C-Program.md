@@ -94,5 +94,8 @@ return 0;
 ```
 This statement is used to return a value from a function and indicates the finishing of a function. 
 
-Next 
+Indentation:
+As you can see the printf and the return statement have been indented or moved to the right side. This is done to make the code more readable. In a program as Hello World, it does not seem to hold much relevance but as the program becomes more complex, it makes the code more readable and less error-prone. Therefore, one must always use indentations and comments to make the code more readable.
+
+Next: [Variables, Data Types & Operators](https://github.com/Rachamv/C-Programming-For-Beginner/wiki/Variables,-Data-Types-&-Operators)
 
