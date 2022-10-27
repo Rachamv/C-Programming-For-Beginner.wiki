@@ -30,6 +30,8 @@ The code above shows the basic structure of a C program. Let's now explore this 
 
 ### Basic Structure of a C Program
 
+![basic in c](https://github.com/Rachamv/C-Programming-For-Beginner/blob/main/src/img/C%20Programming%20For%20Beginners.jpg)
+
 A C program needs many lines even for a simple program.
 <p>If you feel intimidated by the program, DO NOT! Because there is good news,  we don't have to remember everything. So what do we need to consider to get started? For now, remember that any C program we write will follow this structure:</p>
 
@@ -60,9 +62,37 @@ Output
 Hello World
 ```
 Here, the program contains two comments:
+```
+/**
+*
+*      This is a multi-line comment.
+*
+*/ 
+// This is a single comment line.
 
-/******/ Program to print Hello World
-// print Hello World
+```
+A comment is used to display additional information about the program. A comment does not contain any programming logic as it is not read by the compiler. When a comment is encountered by a compiler, the compiler simply skips that line of code. Any line beginning with ‘//’ without quotes OR in between /*…*/ in C is a comment.
 If the computer completely ignores comments, then why do we use them?
-
 Well, the main purpose of using comments is to help other people reading the code understand it.
+
+```
+int main()
+```
+Every C program must have a main() function and this is the function where the execution of program begins, no matter where the function is located in the program.
+```
+{  }
+```
+The opening braces '{' indicates the beginning of the main function and the closing braces '}' indicates the ending of the main function. Everything between these two comprises the body of the main function and are called the blocks.
+
+```
+printf( );
+```
+This line tells the compiler to display the message on the screen. This is also called a statement line in C. Every statement is meant to perform some task. A semi-colon ';' is used to end a statement. Semi-colon character at the end of the statement is used to indicate that the statement is ending there.  The printf() function is used to print character stream of data on stdout console. Everything within **" "** is displayed to the output device.
+
+```
+return 0;
+```
+This statement is used to return a value from a function and indicates the finishing of a function. 
+
+Next 
+
